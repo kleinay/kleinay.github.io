@@ -1,5 +1,12 @@
 [
  {
+  "slug": "the-kernel-as-a-density-random-fourier",
+  "title": "The Kernel as a Density: Random Fourier Features and the Price of Averaging",
+  "byline": "8 min read - 1,892 words",
+  "summary": "A kernel method is a geometric promise: you may work inside an infinite-dimensional feature space while paying only for inner products. The promise is kept by never constructing the features — only the Gram matrix K{ij} = k(xi, xj). The...",
+  "date": "2026-11-29"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
