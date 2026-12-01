@@ -1,5 +1,12 @@
 [
  {
+  "slug": "a-faithfulness-metric-that-prefers-the-wrong",
+  "title": "A Faithfulness Metric That Prefers the Wrong Circuit",
+  "byline": "8 min read - 1,895 words",
+  "summary": "The standard mechanistic-interpretability pipeline reads like three steps. Enumerate candidate subgraphs of the transformer. Score each by how closely its behaviour under intervention tracks the full model. Keep the top-ranked one. A...",
+  "date": "2026-12-01"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
