@@ -1,5 +1,12 @@
 [
  {
+  "slug": "the-fisher-that-isn-t-natural-gradient",
+  "title": "The Fisher That Isn't: Natural Gradient and What Adam Actually Preconditions With",
+  "byline": "8 min read - 1,892 words",
+  "summary": "A durable folk theorem in the optimizer literature says that Adam is a natural gradient method using a diagonal empirical Fisher approximation. The reading is appealing: it explains why per-coordinate adaptive step sizes help, it...",
+  "date": "2026-12-03"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
