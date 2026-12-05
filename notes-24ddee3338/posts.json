@@ -1,5 +1,12 @@
 [
  {
+  "slug": "detection-is-not-forecasting-reading-the-2026",
+  "title": "Detection Is Not Forecasting: Reading the 2026 LLM Suicide-Risk Validation Wave",
+  "byline": "7 min read - 1,828 words",
+  "summary": "A dozen 2026 papers now report that large language models classify suicide risk — from clinical notes, chatbot transcripts, or self-report vignettes — with agreement against human raters that would be respectable in any psychiatric...",
+  "date": "2026-12-05"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
