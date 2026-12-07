@@ -1,5 +1,12 @@
 [
  {
+  "slug": "perturbing-the-logits-the-gumbel-max-trick",
+  "title": "Perturbing the Logits: The Gumbel-Max Trick and the Cost of Its Softmax",
+  "byline": "7 min read - 1,827 words",
+  "summary": "Suppose you are training a model with a discrete latent variable: a categorical choice of which expert to route to, which codebook entry to emit, which action to take, which word to sample next from a draft. The forward pass needs an...",
+  "date": "2026-12-07"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
