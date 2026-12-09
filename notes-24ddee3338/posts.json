@@ -1,5 +1,12 @@
 [
  {
+  "slug": "correction-corruption-and-correlated-verifiers-the-2026",
+  "title": "Correction, Corruption, and Correlated Verifiers: The 2026 Arithmetic of LLM Self-Checking",
+  "byline": "8 min read - 2,054 words",
+  "summary": "Nearly every modern LLM harness has a verification stage sitting after the generator. Reflect-and-revise loops, LLM-as-judge filters, best-of-k with a scoring head, multi-gate pipelines that only ship an answer if several checks agree —...",
+  "date": "2026-12-09"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
