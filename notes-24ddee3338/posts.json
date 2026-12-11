@@ -1,5 +1,12 @@
 [
  {
+  "slug": "rich-get-richer-fairly-p-lya-urns",
+  "title": "Rich Get Richer, Fairly: Pólya Urns and the Chinese Restaurant Process",
+  "byline": "8 min read - 2,066 words",
+  "summary": "When clustering is set up as a modeling problem, the first question is almost always \"how many clusters?\" k-means takes K as input. Gaussian-mixture EM takes K as input, and the BIC score used to choose it is at best an asymptotic...",
+  "date": "2026-12-11"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
