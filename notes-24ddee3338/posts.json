@@ -1,5 +1,12 @@
 [
  {
+  "slug": "when-the-model-fixes-the-past-llm",
+  "title": "When the Model \"Fixes\" the Past: LLM Post-OCR Correction and the Invisible Edit",
+  "byline": "9 min read - 2,284 words",
+  "summary": "For twenty years the measurement attached to \"has OCR improved?\" has been character error rate (CER). You take a gold transcription, align it to the OCR output with Levenshtein's dynamic program, count substitutions, insertions and...",
+  "date": "2026-12-13"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
