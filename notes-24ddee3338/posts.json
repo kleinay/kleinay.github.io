@@ -1,5 +1,12 @@
 [
  {
+  "slug": "fewer-basins-than-it-looks-permutation-symmetry",
+  "title": "Fewer Basins Than It Looks: Permutation Symmetry and Linear Mode Connectivity",
+  "byline": "9 min read - 2,255 words",
+  "summary": "Train the same network twice from different random seeds; call the solutions thetaA and thetaB. Walk along the straight line thetaalpha = (1-alpha)thetaA + alphathetaB in parameter space and plot the training loss. For almost any...",
+  "date": "2026-12-15"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
