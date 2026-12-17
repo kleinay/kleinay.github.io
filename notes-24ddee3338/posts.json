@@ -1,5 +1,12 @@
 [
  {
+  "slug": "novelty-is-a-prompt-auditing-the-ai",
+  "title": "Novelty Is a Prompt: Auditing the AI Scientist's Self-Review",
+  "byline": "8 min read - 2,000 words",
+  "summary": "A recurring claim in the AI-scientist literature of the last two years is that an LLM can judge whether a research idea is new. Pipelines from Sakana, DeepMind, Allen AI and several academic labs run an \"ideation\" agent, then a \"novelty...",
+  "date": "2026-12-17"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
