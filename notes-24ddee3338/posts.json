@@ -1,5 +1,12 @@
 [
  {
+  "slug": "the-mediator-carries-the-effect-causal-mediation",
+  "title": "The Mediator Carries the Effect: Causal Mediation Inside the Transformer",
+  "byline": "9 min read - 2,135 words",
+  "summary": "Mechanistic interpretability has settled on an everyday workflow. You run the model on a \"clean\" prompt, run it again on a \"corrupted\" one that differs in exactly the quantity you care about, and splice an internal activation from one...",
+  "date": "2026-12-19"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
