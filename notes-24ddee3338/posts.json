@@ -1,5 +1,12 @@
 [
  {
+  "slug": "where-the-spectrum-ends-marchenko-pastur",
+  "title": "Where the Spectrum Ends: Marchenko–Pastur and the Spike You Can See",
+  "byline": "8 min read - 1,890 words",
+  "summary": "Hand a working data scientist a Gaussian sample from an identity-covariance distribution in mathbb{R}^{p} with n observations and p/n = 1/2, and ask them to compute the eigenvalues of the sample covariance S = tfrac{1}{n}X^top X. The...",
+  "date": "2026-12-23"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
