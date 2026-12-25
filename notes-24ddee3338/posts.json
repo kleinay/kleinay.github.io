@@ -1,5 +1,12 @@
 [
  {
+  "slug": "shared-according-to-whom-three-definitions",
+  "title": "Shared According to Whom: Three Definitions of a Cross-Modal Feature",
+  "byline": "7 min read - 1,816 words",
+  "summary": "Train a sparse autoencoder on the residual stream of CLIP and you get a dictionary with on the order of 10^{5} atoms, each a direction in the embedding space of a vision–language model. Ask which atoms are \"shared across modalities\" and...",
+  "date": "2026-12-25"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
