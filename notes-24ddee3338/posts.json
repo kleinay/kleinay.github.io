@@ -1,5 +1,12 @@
 [
  {
+  "slug": "when-greedy-earns-its-keep-submodular-maximisation",
+  "title": "When Greedy Earns Its Keep: Submodular Maximisation and the 1 − 1/e Guarantee",
+  "byline": "7 min read - 1,801 words",
+  "summary": "An MSc student asked to build a coreset for instruction tuning, or to pick diverse in-context examples, or to summarise a document by choosing a handful of sentences, usually reaches for a greedy algorithm. Rank candidates by marginal...",
+  "date": "2026-12-27"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
