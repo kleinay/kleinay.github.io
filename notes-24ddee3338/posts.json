@@ -1,5 +1,12 @@
 [
  {
+  "slug": "the-score-hides-in-the-velocity-flow",
+  "title": "The Score Hides in the Velocity: Flow Matching's 2026 Reconciliation",
+  "byline": "8 min read - 1,891 words",
+  "summary": "A string of generative-model releases over 2024 and 2025 — Stable Diffusion 3, Flux, the current open video models — all made the same quiet change: they stopped regressing noise and started regressing velocity. In the companion papers...",
+  "date": "2026-12-29"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
