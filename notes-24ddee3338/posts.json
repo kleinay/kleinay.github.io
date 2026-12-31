@@ -1,5 +1,12 @@
 [
  {
+  "slug": "the-influence-function-was-a-derivative-before",
+  "title": "The Influence Function Was a Derivative Before It Was a Diagnostic",
+  "byline": "8 min read - 1,901 words",
+  "summary": "A research engineer opens a trained model, picks a test example the model gets wrong, and asks which training points were \"responsible\". A library answers with a ranked list — the top one is a plausible near-duplicate, the next five are...",
+  "date": "2026-12-31"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
