@@ -1,5 +1,12 @@
 [
  {
+  "slug": "the-five-percent-that-carries-the-facts",
+  "title": "The Five Percent That Carries the Facts: Retrieval Heads in Long-Context LLMs",
+  "byline": "8 min read - 1,990 words",
+  "summary": "A 7B-parameter decoder sees a 32K-token document, a question whose answer is a single sentence buried somewhere in the middle, and a single generation position at which it must start producing the answer. It produces the right one. The...",
+  "date": "2027-01-01"
+ },
+ {
   "slug": "the-novelty-mirage-when-llm-judges-grade",
   "title": "The Novelty Mirage: When LLM Judges Grade LLM Hypotheses",
   "byline": "10 min read - 2,430 words",
